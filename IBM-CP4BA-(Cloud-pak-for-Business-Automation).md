@@ -1,3 +1,8 @@
 # IBM CP4BA (Cloud pak for Business Automation)
 ## Functional Archi
-![](https://www.ibm.com/docs/en/SSYHZ8_22.0.2/com.ibm.dba.overview/images/diag_capabilities_2020.jpg)
+![image](https://user-images.githubusercontent.com/12274449/213894344-5d4bcc5f-7092-48ca-b623-4cf5657cc3e7.png)
+
+
+## Reference
+[odm-docker-kubernetes](https://github.com/DecisionsDev/odm-docker-kubernetes)
+[IBM Operational Decision Manager on Certified Kubernetes](https://github.com/DecisionsDev/odm-docker-kubernetes#readme)
