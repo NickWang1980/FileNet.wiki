@@ -10,7 +10,15 @@
 # RAD of BAW only
 
 ![](https://www.ibm.com/docs/en/SS8JB4_22.x/com.ibm.wbpm.workflow.main.doc/images/runtime_env.png)
+***
 
+# Editions,Versions of CP4BA
+
+
+***
+# HW/SW prerequisites and compatibilities
+
+***
 
 # IBM CP4BA Installation on AWZ EKS
 
