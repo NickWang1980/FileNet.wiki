@@ -21,6 +21,8 @@ I have green-outlined capabilities required for our solution.
 
 ## Installation, configuration and deployment 
 ### Installation of STARTER DEPLOYMENT of IBM CP4BA on AWZ EKS
+#### requirements 
+[HW Requirement for starter deployment](https://www.ibm.com/docs/en/cloud-paks/cp-biz-automation/22.0.2?topic=deployment-system-requirements)
 
 ### Installation of PROD DEPLOYMENT of IBM CP4BA on AWZ EKS
 
