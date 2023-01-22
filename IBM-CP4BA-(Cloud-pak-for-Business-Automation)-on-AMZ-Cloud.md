@@ -20,8 +20,9 @@ I have green-outlined capabilities required for our solution.
 ***
 
 ## Installation, configuration and deployment 
-### Installation of IBM CP4BA on AWZ EKS
+### Installation of STARTER DEPLOYMENT of IBM CP4BA on AWZ EKS
 
+### Installation of PROD DEPLOYMENT of IBM CP4BA on AWZ EKS
 
 
 ***
