@@ -11,8 +11,7 @@
 ***
 
 ## IBM BAW SSO with SMAL
-
-
+[APAR 373524 - Configuring SAML in IBM Business Automation Workflow.docx](https://github.com/NickWang1980/FileNet/blob/c2a38c864faf36953120a2f74d9e2a4b533e97e2/APAR%20373524%20-%20Configuring%20SAML%20in%20IBM%20Business%20Automation%20Workflow.docx)
 
 ## Reference
 [odm-docker-kubernetes](https://github.com/DecisionsDev/odm-docker-kubernetes)
