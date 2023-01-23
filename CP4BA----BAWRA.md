@@ -12,3 +12,7 @@ https://www.ibm.com/docs/en/cloud-paks/cp-biz-automation/22.0.2?topic=workflow-a
 
 ## Planning for installation
 Authoring tooling (Case Builder) should only exist in the lowest stage,e.g. DEV. Here you can author and test your Case Management solutions. For any higher stage, you would use the Case Admin desktop (or the deployment manager) to deploy the Case solution artefacts. When moving to BAW containers on CNCF, you would add a Process Center installation which provides the Case Builder (and also WebPD) authoring tools. From Workflow Center, you export your BAW Case solution artefacts and you can either use the BAW admin desktop or the BAW container runtime workflow operations REST API to deploy the exported artefacts to the higher workflow runtime stages.
+***
+## BAW on Containers RT
+![34c791018ab84780be7ba66d1937f112](https://user-images.githubusercontent.com/12274449/213952153-8e39ea40-d2ca-4c82-8af1-ee3a5cd190b0.png)
+
