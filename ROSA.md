@@ -4,7 +4,7 @@
 
 ** AWS quick start can be used to build up OCP on AWS (3rd from the left). 
 
-** Self-managed OCP is fit for customers who already have expertise and experience themselves . 
+** Self-managed OCP is fit for customers who already have expertise and experience themselves . This point is meant for production environment. 
 
 
 https://pages.awscloud.com/apn-tv-491.html
