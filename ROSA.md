@@ -1,7 +1,9 @@
-# Openshift options on AWS
+# Openshift TAD
 
 ![image](https://user-images.githubusercontent.com/12274449/216609425-18848f45-b3d8-4937-a994-13bf3852b628.png)
 
+
+# Openshift options on AWS
 ![image](https://user-images.githubusercontent.com/12274449/216609819-6e3824d0-2ce4-4b54-b614-a835a98669e7.png)
 
 ** AWS quick start can be used to build up OCP on AWS (3rd from the left). 
