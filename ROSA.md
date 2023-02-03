@@ -1,4 +1,4 @@
-h1. Openshift options on AWS
+# Openshift options on AWS
 
 ![image](https://user-images.githubusercontent.com/12274449/216609425-18848f45-b3d8-4937-a994-13bf3852b628.png)
 
