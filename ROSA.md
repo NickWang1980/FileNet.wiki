@@ -1,3 +1,5 @@
+h1. Openshift options on AWS
+
 ![image](https://user-images.githubusercontent.com/12274449/216609425-18848f45-b3d8-4937-a994-13bf3852b628.png)
 
 ![image](https://user-images.githubusercontent.com/12274449/216609819-6e3824d0-2ce4-4b54-b614-a835a98669e7.png)
@@ -6,5 +8,9 @@
 
 ** Self-managed OCP is fit for customers who already have expertise and experience themselves . This point is meant for production environment. 
 
+
+
+* Reference
+https://play.vidyard.com/4zxndkXiwuEoeV1Gne2kfV.jpg
 
 https://pages.awscloud.com/apn-tv-491.html
