@@ -10,9 +10,18 @@
 
 ** Self-managed OCP is fit for customers who already have expertise and experience themselves . This point is meant for production environment. 
 
+# Access of each options
+![image](https://user-images.githubusercontent.com/12274449/216617049-948336d4-0ff4-451a-ab4f-85bba7c3d047.png)
+
+# Openshift SRE
+![image](https://user-images.githubusercontent.com/12274449/216617207-ccc5f3eb-11ec-4e7d-b412-564e23e38be8.png)
+
+# ROSA
+![image](https://user-images.githubusercontent.com/12274449/216617270-fe1ac265-7fc4-4a06-a019-47e32ea52f52.png)
 
 
-* Reference
+
+# Reference
 https://play.vidyard.com/4zxndkXiwuEoeV1Gne2kfV.jpg
 
 https://pages.awscloud.com/apn-tv-491.html
