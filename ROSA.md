@@ -2,5 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/12274449/216609819-6e3824d0-2ce4-4b54-b614-a835a98669e7.png)
 
+** AWS quick start can be used to build up OCP on AWS (3rd from the left). 
+
 
 https://pages.awscloud.com/apn-tv-491.html
