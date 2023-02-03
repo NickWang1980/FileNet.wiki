@@ -22,7 +22,9 @@
 # ROSA - Joint Managed offering benefits
 ![image](https://user-images.githubusercontent.com/12274449/216617651-0bd66c1b-d369-4a16-a372-bcc8672535c9.png)
 
-# Reference
-https://play.vidyard.com/4zxndkXiwuEoeV1Gne2kfV.jpg
 
+
+
+
+### Reference
 https://pages.awscloud.com/apn-tv-491.html
