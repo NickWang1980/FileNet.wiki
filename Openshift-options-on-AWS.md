@@ -19,6 +19,8 @@
 # ROSA
 ![image](https://user-images.githubusercontent.com/12274449/216617270-fe1ac265-7fc4-4a06-a019-47e32ea52f52.png)
 
+# ROSA - Joint Managed offering benefits
+![image](https://user-images.githubusercontent.com/12274449/216617522-e4a204a4-10c2-406d-8df9-b7abb2a3f126.png)
 
 
 # Reference
